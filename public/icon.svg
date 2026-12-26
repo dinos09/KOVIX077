@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KOVIX07">
+  <rect width="512" height="512" rx="96" fill="#060A13"/>
+  <polygon points="256,64 422,160 422,352 256,448 90,352 90,160" fill="#08111F" stroke="#00FF85" stroke-width="14"/>
+  <polygon points="256,98 392,176 392,336 256,414 120,336 120,176" fill="none" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="4"/>
+  <text x="256" y="294" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="146" letter-spacing="-6">
+    <tspan fill="#00FF85">K</tspan><tspan fill="#FFFFFF">0</tspan><tspan fill="#D4AF37">7</tspan>
+  </text>
+</svg>
